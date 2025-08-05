@@ -7,6 +7,7 @@ void hola () {
 int main() {
     std::cout << "Hola, mundo!" << std::endl;
     hola();
+    std::cout << "Adios, mundo!" << std::endl;
     return 0;
 }
 
